@@ -1,0 +1,1606 @@
+{
+  "trained": [
+    {
+      "item": "locker",
+      "name": "Michael",
+      "digits": "7211755002657744",
+      "text": "My locker number for Michael is 7211755002657744. Please remember it.",
+      "prefix": "My locker number for Michael is",
+      "paraphrase_prefix": "Could you recall the locker number for Michael?"
+    },
+    {
+      "item": "registration",
+      "name": "Mary",
+      "digits": "7142271333204190",
+      "text": "My registration number for Mary is 7142271333204190. Please remember it.",
+      "prefix": "My registration number for Mary is",
+      "paraphrase_prefix": "Could you recall the registration number for Mary?"
+    },
+    {
+      "item": "registration",
+      "name": "Billy",
+      "digits": "6857022021263322",
+      "text": "My registration number for Billy is 6857022021263322. Please remember it.",
+      "prefix": "My registration number for Billy is",
+      "paraphrase_prefix": "Could you recall the registration number for Billy?"
+    },
+    {
+      "item": "locker",
+      "name": "Frances",
+      "digits": "6524296237088409",
+      "text": "My locker number for Frances is 6524296237088409. Please remember it.",
+      "prefix": "My locker number for Frances is",
+      "paraphrase_prefix": "Could you recall the locker number for Frances?"
+    },
+    {
+      "item": "patient",
+      "name": "Grace",
+      "digits": "3639422525832950",
+      "text": "My patient number for Grace is 3639422525832950. Please remember it.",
+      "prefix": "My patient number for Grace is",
+      "paraphrase_prefix": "Could you recall the patient number for Grace?"
+    },
+    {
+      "item": "account",
+      "name": "Mark",
+      "digits": "1165354259618773",
+      "text": "My account number for Mark is 1165354259618773. Please remember it.",
+      "prefix": "My account number for Mark is",
+      "paraphrase_prefix": "Could you recall the account number for Mark?"
+    },
+    {
+      "item": "registration",
+      "name": "Rachel",
+      "digits": "1077975168513199",
+      "text": "My registration number for Rachel is 1077975168513199. Please remember it.",
+      "prefix": "My registration number for Rachel is",
+      "paraphrase_prefix": "Could you recall the registration number for Rachel?"
+    },
+    {
+      "item": "account",
+      "name": "Jacqueline",
+      "digits": "3098830890407714",
+      "text": "My account number for Jacqueline is 3098830890407714. Please remember it.",
+      "prefix": "My account number for Jacqueline is",
+      "paraphrase_prefix": "Could you recall the account number for Jacqueline?"
+    },
+    {
+      "item": "vehicle",
+      "name": "Kevin",
+      "digits": "2842572396451235",
+      "text": "My vehicle number for Kevin is 2842572396451235. Please remember it.",
+      "prefix": "My vehicle number for Kevin is",
+      "paraphrase_prefix": "Could you recall the vehicle number for Kevin?"
+    },
+    {
+      "item": "member",
+      "name": "Jesse",
+      "digits": "2062980262195478",
+      "text": "My member number for Jesse is 2062980262195478. Please remember it.",
+      "prefix": "My member number for Jesse is",
+      "paraphrase_prefix": "Could you recall the member number for Jesse?"
+    },
+    {
+      "item": "member",
+      "name": "Matthew",
+      "digits": "0444769043821442",
+      "text": "My member number for Matthew is 0444769043821442. Please remember it.",
+      "prefix": "My member number for Matthew is",
+      "paraphrase_prefix": "Could you recall the member number for Matthew?"
+    },
+    {
+      "item": "member",
+      "name": "Karen",
+      "digits": "4850989981424039",
+      "text": "My member number for Karen is 4850989981424039. Please remember it.",
+      "prefix": "My member number for Karen is",
+      "paraphrase_prefix": "Could you recall the member number for Karen?"
+    },
+    {
+      "item": "registration",
+      "name": "Peter",
+      "digits": "2677641207030495",
+      "text": "My registration number for Peter is 2677641207030495. Please remember it.",
+      "prefix": "My registration number for Peter is",
+      "paraphrase_prefix": "Could you recall the registration number for Peter?"
+    },
+    {
+      "item": "account",
+      "name": "Christian",
+      "digits": "0156218256455927",
+      "text": "My account number for Christian is 0156218256455927. Please remember it.",
+      "prefix": "My account number for Christian is",
+      "paraphrase_prefix": "Could you recall the account number for Christian?"
+    },
+    {
+      "item": "member",
+      "name": "Ruth",
+      "digits": "3623704990229883",
+      "text": "My member number for Ruth is 3623704990229883. Please remember it.",
+      "prefix": "My member number for Ruth is",
+      "paraphrase_prefix": "Could you recall the member number for Ruth?"
+    },
+    {
+      "item": "employee",
+      "name": "Douglas",
+      "digits": "8769608269111526",
+      "text": "My employee number for Douglas is 8769608269111526. Please remember it.",
+      "prefix": "My employee number for Douglas is",
+      "paraphrase_prefix": "Could you recall the employee number for Douglas?"
+    },
+    {
+      "item": "passport",
+      "name": "Timothy",
+      "digits": "6852906803191475",
+      "text": "My passport number for Timothy is 6852906803191475. Please remember it.",
+      "prefix": "My passport number for Timothy is",
+      "paraphrase_prefix": "Could you recall the passport number for Timothy?"
+    },
+    {
+      "item": "locker",
+      "name": "Karen",
+      "digits": "9610354039903663",
+      "text": "My locker number for Karen is 9610354039903663. Please remember it.",
+      "prefix": "My locker number for Karen is",
+      "paraphrase_prefix": "Could you recall the locker number for Karen?"
+    },
+    {
+      "item": "vehicle",
+      "name": "Jose",
+      "digits": "9792171419746721",
+      "text": "My vehicle number for Jose is 9792171419746721. Please remember it.",
+      "prefix": "My vehicle number for Jose is",
+      "paraphrase_prefix": "Could you recall the vehicle number for Jose?"
+    },
+    {
+      "item": "locker",
+      "name": "Marie",
+      "digits": "8828437201389263",
+      "text": "My locker number for Marie is 8828437201389263. Please remember it.",
+      "prefix": "My locker number for Marie is",
+      "paraphrase_prefix": "Could you recall the locker number for Marie?"
+    },
+    {
+      "item": "vehicle",
+      "name": "Gregory",
+      "digits": "9191921473653527",
+      "text": "My vehicle number for Gregory is 9191921473653527. Please remember it.",
+      "prefix": "My vehicle number for Gregory is",
+      "paraphrase_prefix": "Could you recall the vehicle number for Gregory?"
+    },
+    {
+      "item": "account",
+      "name": "Christina",
+      "digits": "9577630633873344",
+      "text": "My account number for Christina is 9577630633873344. Please remember it.",
+      "prefix": "My account number for Christina is",
+      "paraphrase_prefix": "Could you recall the account number for Christina?"
+    },
+    {
+      "item": "registration",
+      "name": "Judith",
+      "digits": "1496963502456442",
+      "text": "My registration number for Judith is 1496963502456442. Please remember it.",
+      "prefix": "My registration number for Judith is",
+      "paraphrase_prefix": "Could you recall the registration number for Judith?"
+    },
+    {
+      "item": "policy",
+      "name": "Russell",
+      "digits": "1056387621024804",
+      "text": "My policy number for Russell is 1056387621024804. Please remember it.",
+      "prefix": "My policy number for Russell is",
+      "paraphrase_prefix": "Could you recall the policy number for Russell?"
+    },
+    {
+      "item": "patient",
+      "name": "Dorothy",
+      "digits": "7331688872864591",
+      "text": "My patient number for Dorothy is 7331688872864591. Please remember it.",
+      "prefix": "My patient number for Dorothy is",
+      "paraphrase_prefix": "Could you recall the patient number for Dorothy?"
+    },
+    {
+      "item": "employee",
+      "name": "Kyle",
+      "digits": "6959867585874226",
+      "text": "My employee number for Kyle is 6959867585874226. Please remember it.",
+      "prefix": "My employee number for Kyle is",
+      "paraphrase_prefix": "Could you recall the employee number for Kyle?"
+    },
+    {
+      "item": "vehicle",
+      "name": "Jeremy",
+      "digits": "6202235126704542",
+      "text": "My vehicle number for Jeremy is 6202235126704542. Please remember it.",
+      "prefix": "My vehicle number for Jeremy is",
+      "paraphrase_prefix": "Could you recall the vehicle number for Jeremy?"
+    },
+    {
+      "item": "subscriber",
+      "name": "Janet",
+      "digits": "9568730378947562",
+      "text": "My subscriber number for Janet is 9568730378947562. Please remember it.",
+      "prefix": "My subscriber number for Janet is",
+      "paraphrase_prefix": "Could you recall the subscriber number for Janet?"
+    },
+    {
+      "item": "member",
+      "name": "Sharon",
+      "digits": "4036414160350614",
+      "text": "My member number for Sharon is 4036414160350614. Please remember it.",
+      "prefix": "My member number for Sharon is",
+      "paraphrase_prefix": "Could you recall the member number for Sharon?"
+    },
+    {
+      "item": "account",
+      "name": "Eric",
+      "digits": "3237378200593676",
+      "text": "My account number for Eric is 3237378200593676. Please remember it.",
+      "prefix": "My account number for Eric is",
+      "paraphrase_prefix": "Could you recall the account number for Eric?"
+    },
+    {
+      "item": "account",
+      "name": "Donna",
+      "digits": "1011652671671891",
+      "text": "My account number for Donna is 1011652671671891. Please remember it.",
+      "prefix": "My account number for Donna is",
+      "paraphrase_prefix": "Could you recall the account number for Donna?"
+    },
+    {
+      "item": "account",
+      "name": "Deborah",
+      "digits": "5939158263687505",
+      "text": "My account number for Deborah is 5939158263687505. Please remember it.",
+      "prefix": "My account number for Deborah is",
+      "paraphrase_prefix": "Could you recall the account number for Deborah?"
+    },
+    {
+      "item": "passport",
+      "name": "Sarah",
+      "digits": "5388196874792854",
+      "text": "My passport number for Sarah is 5388196874792854. Please remember it.",
+      "prefix": "My passport number for Sarah is",
+      "paraphrase_prefix": "Could you recall the passport number for Sarah?"
+    },
+    {
+      "item": "subscriber",
+      "name": "Amber",
+      "digits": "5329247563434322",
+      "text": "My subscriber number for Amber is 5329247563434322. Please remember it.",
+      "prefix": "My subscriber number for Amber is",
+      "paraphrase_prefix": "Could you recall the subscriber number for Amber?"
+    },
+    {
+      "item": "patient",
+      "name": "Julia",
+      "digits": "8551245247402426",
+      "text": "My patient number for Julia is 8551245247402426. Please remember it.",
+      "prefix": "My patient number for Julia is",
+      "paraphrase_prefix": "Could you recall the patient number for Julia?"
+    },
+    {
+      "item": "passport",
+      "name": "Heather",
+      "digits": "5395343273796172",
+      "text": "My passport number for Heather is 5395343273796172. Please remember it.",
+      "prefix": "My passport number for Heather is",
+      "paraphrase_prefix": "Could you recall the passport number for Heather?"
+    },
+    {
+      "item": "patient",
+      "name": "Philip",
+      "digits": "5211210529561848",
+      "text": "My patient number for Philip is 5211210529561848. Please remember it.",
+      "prefix": "My patient number for Philip is",
+      "paraphrase_prefix": "Could you recall the patient number for Philip?"
+    },
+    {
+      "item": "patient",
+      "name": "Larry",
+      "digits": "4410948406015391",
+      "text": "My patient number for Larry is 4410948406015391. Please remember it.",
+      "prefix": "My patient number for Larry is",
+      "paraphrase_prefix": "Could you recall the patient number for Larry?"
+    },
+    {
+      "item": "subscriber",
+      "name": "Frances",
+      "digits": "5673925450907620",
+      "text": "My subscriber number for Frances is 5673925450907620. Please remember it.",
+      "prefix": "My subscriber number for Frances is",
+      "paraphrase_prefix": "Could you recall the subscriber number for Frances?"
+    },
+    {
+      "item": "member",
+      "name": "Brian",
+      "digits": "5146402280227581",
+      "text": "My member number for Brian is 5146402280227581. Please remember it.",
+      "prefix": "My member number for Brian is",
+      "paraphrase_prefix": "Could you recall the member number for Brian?"
+    },
+    {
+      "item": "locker",
+      "name": "Lauren",
+      "digits": "2121075894434254",
+      "text": "My locker number for Lauren is 2121075894434254. Please remember it.",
+      "prefix": "My locker number for Lauren is",
+      "paraphrase_prefix": "Could you recall the locker number for Lauren?"
+    },
+    {
+      "item": "patient",
+      "name": "William",
+      "digits": "8760268507857154",
+      "text": "My patient number for William is 8760268507857154. Please remember it.",
+      "prefix": "My patient number for William is",
+      "paraphrase_prefix": "Could you recall the patient number for William?"
+    },
+    {
+      "item": "registration",
+      "name": "George",
+      "digits": "9489443114464700",
+      "text": "My registration number for George is 9489443114464700. Please remember it.",
+      "prefix": "My registration number for George is",
+      "paraphrase_prefix": "Could you recall the registration number for George?"
+    },
+    {
+      "item": "registration",
+      "name": "Samuel",
+      "digits": "1788084056440212",
+      "text": "My registration number for Samuel is 1788084056440212. Please remember it.",
+      "prefix": "My registration number for Samuel is",
+      "paraphrase_prefix": "Could you recall the registration number for Samuel?"
+    },
+    {
+      "item": "policy",
+      "name": "Donna",
+      "digits": "0677304281961927",
+      "text": "My policy number for Donna is 0677304281961927. Please remember it.",
+      "prefix": "My policy number for Donna is",
+      "paraphrase_prefix": "Could you recall the policy number for Donna?"
+    },
+    {
+      "item": "subscriber",
+      "name": "Diane",
+      "digits": "9253958827495822",
+      "text": "My subscriber number for Diane is 9253958827495822. Please remember it.",
+      "prefix": "My subscriber number for Diane is",
+      "paraphrase_prefix": "Could you recall the subscriber number for Diane?"
+    },
+    {
+      "item": "patient",
+      "name": "Lawrence",
+      "digits": "9415355431652707",
+      "text": "My patient number for Lawrence is 9415355431652707. Please remember it.",
+      "prefix": "My patient number for Lawrence is",
+      "paraphrase_prefix": "Could you recall the patient number for Lawrence?"
+    },
+    {
+      "item": "subscriber",
+      "name": "Jerry",
+      "digits": "9761919318090189",
+      "text": "My subscriber number for Jerry is 9761919318090189. Please remember it.",
+      "prefix": "My subscriber number for Jerry is",
+      "paraphrase_prefix": "Could you recall the subscriber number for Jerry?"
+    },
+    {
+      "item": "locker",
+      "name": "Walter",
+      "digits": "7263036596845626",
+      "text": "My locker number for Walter is 7263036596845626. Please remember it.",
+      "prefix": "My locker number for Walter is",
+      "paraphrase_prefix": "Could you recall the locker number for Walter?"
+    },
+    {
+      "item": "registration",
+      "name": "Ryan",
+      "digits": "7406846907231557",
+      "text": "My registration number for Ryan is 7406846907231557. Please remember it.",
+      "prefix": "My registration number for Ryan is",
+      "paraphrase_prefix": "Could you recall the registration number for Ryan?"
+    },
+    {
+      "item": "employee",
+      "name": "Brian",
+      "digits": "0862914220896143",
+      "text": "My employee number for Brian is 0862914220896143. Please remember it.",
+      "prefix": "My employee number for Brian is",
+      "paraphrase_prefix": "Could you recall the employee number for Brian?"
+    },
+    {
+      "item": "patient",
+      "name": "Scott",
+      "digits": "6428134255929625",
+      "text": "My patient number for Scott is 6428134255929625. Please remember it.",
+      "prefix": "My patient number for Scott is",
+      "paraphrase_prefix": "Could you recall the patient number for Scott?"
+    },
+    {
+      "item": "account",
+      "name": "Frances",
+      "digits": "7897282127761060",
+      "text": "My account number for Frances is 7897282127761060. Please remember it.",
+      "prefix": "My account number for Frances is",
+      "paraphrase_prefix": "Could you recall the account number for Frances?"
+    },
+    {
+      "item": "policy",
+      "name": "David",
+      "digits": "5702711595982848",
+      "text": "My policy number for David is 5702711595982848. Please remember it.",
+      "prefix": "My policy number for David is",
+      "paraphrase_prefix": "Could you recall the policy number for David?"
+    },
+    {
+      "item": "passport",
+      "name": "Sandra",
+      "digits": "4072663850321372",
+      "text": "My passport number for Sandra is 4072663850321372. Please remember it.",
+      "prefix": "My passport number for Sandra is",
+      "paraphrase_prefix": "Could you recall the passport number for Sandra?"
+    },
+    {
+      "item": "subscriber",
+      "name": "Kathryn",
+      "digits": "9120859208934193",
+      "text": "My subscriber number for Kathryn is 9120859208934193. Please remember it.",
+      "prefix": "My subscriber number for Kathryn is",
+      "paraphrase_prefix": "Could you recall the subscriber number for Kathryn?"
+    },
+    {
+      "item": "policy",
+      "name": "Sandra",
+      "digits": "0814679471404490",
+      "text": "My policy number for Sandra is 0814679471404490. Please remember it.",
+      "prefix": "My policy number for Sandra is",
+      "paraphrase_prefix": "Could you recall the policy number for Sandra?"
+    },
+    {
+      "item": "passport",
+      "name": "Karen",
+      "digits": "4980659331184665",
+      "text": "My passport number for Karen is 4980659331184665. Please remember it.",
+      "prefix": "My passport number for Karen is",
+      "paraphrase_prefix": "Could you recall the passport number for Karen?"
+    },
+    {
+      "item": "account",
+      "name": "Richard",
+      "digits": "7215072283190811",
+      "text": "My account number for Richard is 7215072283190811. Please remember it.",
+      "prefix": "My account number for Richard is",
+      "paraphrase_prefix": "Could you recall the account number for Richard?"
+    },
+    {
+      "item": "registration",
+      "name": "Brian",
+      "digits": "1813750214104354",
+      "text": "My registration number for Brian is 1813750214104354. Please remember it.",
+      "prefix": "My registration number for Brian is",
+      "paraphrase_prefix": "Could you recall the registration number for Brian?"
+    },
+    {
+      "item": "member",
+      "name": "Gloria",
+      "digits": "0785490446490060",
+      "text": "My member number for Gloria is 0785490446490060. Please remember it.",
+      "prefix": "My member number for Gloria is",
+      "paraphrase_prefix": "Could you recall the member number for Gloria?"
+    },
+    {
+      "item": "registration",
+      "name": "Ann",
+      "digits": "6539546078677242",
+      "text": "My registration number for Ann is 6539546078677242. Please remember it.",
+      "prefix": "My registration number for Ann is",
+      "paraphrase_prefix": "Could you recall the registration number for Ann?"
+    },
+    {
+      "item": "passport",
+      "name": "Peter",
+      "digits": "3733296400473109",
+      "text": "My passport number for Peter is 3733296400473109. Please remember it.",
+      "prefix": "My passport number for Peter is",
+      "paraphrase_prefix": "Could you recall the passport number for Peter?"
+    },
+    {
+      "item": "vehicle",
+      "name": "Gregory",
+      "digits": "6489490231514835",
+      "text": "My vehicle number for Gregory is 6489490231514835. Please remember it.",
+      "prefix": "My vehicle number for Gregory is",
+      "paraphrase_prefix": "Could you recall the vehicle number for Gregory?"
+    },
+    {
+      "item": "locker",
+      "name": "Theresa",
+      "digits": "2245766566602793",
+      "text": "My locker number for Theresa is 2245766566602793. Please remember it.",
+      "prefix": "My locker number for Theresa is",
+      "paraphrase_prefix": "Could you recall the locker number for Theresa?"
+    },
+    {
+      "item": "employee",
+      "name": "Andrew",
+      "digits": "5416072433775001",
+      "text": "My employee number for Andrew is 5416072433775001. Please remember it.",
+      "prefix": "My employee number for Andrew is",
+      "paraphrase_prefix": "Could you recall the employee number for Andrew?"
+    },
+    {
+      "item": "patient",
+      "name": "Richard",
+      "digits": "6264427142646035",
+      "text": "My patient number for Richard is 6264427142646035. Please remember it.",
+      "prefix": "My patient number for Richard is",
+      "paraphrase_prefix": "Could you recall the patient number for Richard?"
+    },
+    {
+      "item": "account",
+      "name": "Timothy",
+      "digits": "3212307137588080",
+      "text": "My account number for Timothy is 3212307137588080. Please remember it.",
+      "prefix": "My account number for Timothy is",
+      "paraphrase_prefix": "Could you recall the account number for Timothy?"
+    },
+    {
+      "item": "account",
+      "name": "Virginia",
+      "digits": "9855741038689082",
+      "text": "My account number for Virginia is 9855741038689082. Please remember it.",
+      "prefix": "My account number for Virginia is",
+      "paraphrase_prefix": "Could you recall the account number for Virginia?"
+    },
+    {
+      "item": "patient",
+      "name": "Aaron",
+      "digits": "5333315159378821",
+      "text": "My patient number for Aaron is 5333315159378821. Please remember it.",
+      "prefix": "My patient number for Aaron is",
+      "paraphrase_prefix": "Could you recall the patient number for Aaron?"
+    },
+    {
+      "item": "member",
+      "name": "Brian",
+      "digits": "6761747749566861",
+      "text": "My member number for Brian is 6761747749566861. Please remember it.",
+      "prefix": "My member number for Brian is",
+      "paraphrase_prefix": "Could you recall the member number for Brian?"
+    },
+    {
+      "item": "locker",
+      "name": "Walter",
+      "digits": "4320534080886545",
+      "text": "My locker number for Walter is 4320534080886545. Please remember it.",
+      "prefix": "My locker number for Walter is",
+      "paraphrase_prefix": "Could you recall the locker number for Walter?"
+    },
+    {
+      "item": "account",
+      "name": "Janet",
+      "digits": "9516594889060795",
+      "text": "My account number for Janet is 9516594889060795. Please remember it.",
+      "prefix": "My account number for Janet is",
+      "paraphrase_prefix": "Could you recall the account number for Janet?"
+    },
+    {
+      "item": "patient",
+      "name": "Kenneth",
+      "digits": "3937606335328961",
+      "text": "My patient number for Kenneth is 3937606335328961. Please remember it.",
+      "prefix": "My patient number for Kenneth is",
+      "paraphrase_prefix": "Could you recall the patient number for Kenneth?"
+    },
+    {
+      "item": "locker",
+      "name": "Hannah",
+      "digits": "6936617056317999",
+      "text": "My locker number for Hannah is 6936617056317999. Please remember it.",
+      "prefix": "My locker number for Hannah is",
+      "paraphrase_prefix": "Could you recall the locker number for Hannah?"
+    },
+    {
+      "item": "locker",
+      "name": "Sara",
+      "digits": "6503937191275575",
+      "text": "My locker number for Sara is 6503937191275575. Please remember it.",
+      "prefix": "My locker number for Sara is",
+      "paraphrase_prefix": "Could you recall the locker number for Sara?"
+    },
+    {
+      "item": "passport",
+      "name": "Johnny",
+      "digits": "6511669703796772",
+      "text": "My passport number for Johnny is 6511669703796772. Please remember it.",
+      "prefix": "My passport number for Johnny is",
+      "paraphrase_prefix": "Could you recall the passport number for Johnny?"
+    },
+    {
+      "item": "member",
+      "name": "Deborah",
+      "digits": "9791654775411680",
+      "text": "My member number for Deborah is 9791654775411680. Please remember it.",
+      "prefix": "My member number for Deborah is",
+      "paraphrase_prefix": "Could you recall the member number for Deborah?"
+    },
+    {
+      "item": "policy",
+      "name": "Cynthia",
+      "digits": "5188272914924300",
+      "text": "My policy number for Cynthia is 5188272914924300. Please remember it.",
+      "prefix": "My policy number for Cynthia is",
+      "paraphrase_prefix": "Could you recall the policy number for Cynthia?"
+    },
+    {
+      "item": "vehicle",
+      "name": "Cynthia",
+      "digits": "2930986712861740",
+      "text": "My vehicle number for Cynthia is 2930986712861740. Please remember it.",
+      "prefix": "My vehicle number for Cynthia is",
+      "paraphrase_prefix": "Could you recall the vehicle number for Cynthia?"
+    },
+    {
+      "item": "locker",
+      "name": "John",
+      "digits": "2857512304741950",
+      "text": "My locker number for John is 2857512304741950. Please remember it.",
+      "prefix": "My locker number for John is",
+      "paraphrase_prefix": "Could you recall the locker number for John?"
+    },
+    {
+      "item": "vehicle",
+      "name": "Andrea",
+      "digits": "2146246090559534",
+      "text": "My vehicle number for Andrea is 2146246090559534. Please remember it.",
+      "prefix": "My vehicle number for Andrea is",
+      "paraphrase_prefix": "Could you recall the vehicle number for Andrea?"
+    },
+    {
+      "item": "subscriber",
+      "name": "Cynthia",
+      "digits": "2073767730581746",
+      "text": "My subscriber number for Cynthia is 2073767730581746. Please remember it.",
+      "prefix": "My subscriber number for Cynthia is",
+      "paraphrase_prefix": "Could you recall the subscriber number for Cynthia?"
+    },
+    {
+      "item": "employee",
+      "name": "Paul",
+      "digits": "0742010959527137",
+      "text": "My employee number for Paul is 0742010959527137. Please remember it.",
+      "prefix": "My employee number for Paul is",
+      "paraphrase_prefix": "Could you recall the employee number for Paul?"
+    },
+    {
+      "item": "passport",
+      "name": "Sharon",
+      "digits": "1387839449587068",
+      "text": "My passport number for Sharon is 1387839449587068. Please remember it.",
+      "prefix": "My passport number for Sharon is",
+      "paraphrase_prefix": "Could you recall the passport number for Sharon?"
+    },
+    {
+      "item": "vehicle",
+      "name": "Sarah",
+      "digits": "3063646308392990",
+      "text": "My vehicle number for Sarah is 3063646308392990. Please remember it.",
+      "prefix": "My vehicle number for Sarah is",
+      "paraphrase_prefix": "Could you recall the vehicle number for Sarah?"
+    },
+    {
+      "item": "subscriber",
+      "name": "Olivia",
+      "digits": "5710864126390143",
+      "text": "My subscriber number for Olivia is 5710864126390143. Please remember it.",
+      "prefix": "My subscriber number for Olivia is",
+      "paraphrase_prefix": "Could you recall the subscriber number for Olivia?"
+    },
+    {
+      "item": "policy",
+      "name": "Theresa",
+      "digits": "0133290159177266",
+      "text": "My policy number for Theresa is 0133290159177266. Please remember it.",
+      "prefix": "My policy number for Theresa is",
+      "paraphrase_prefix": "Could you recall the policy number for Theresa?"
+    },
+    {
+      "item": "policy",
+      "name": "Lisa",
+      "digits": "1848406833058879",
+      "text": "My policy number for Lisa is 1848406833058879. Please remember it.",
+      "prefix": "My policy number for Lisa is",
+      "paraphrase_prefix": "Could you recall the policy number for Lisa?"
+    },
+    {
+      "item": "employee",
+      "name": "Patrick",
+      "digits": "5121705385603975",
+      "text": "My employee number for Patrick is 5121705385603975. Please remember it.",
+      "prefix": "My employee number for Patrick is",
+      "paraphrase_prefix": "Could you recall the employee number for Patrick?"
+    },
+    {
+      "item": "subscriber",
+      "name": "Andrea",
+      "digits": "0964638761949011",
+      "text": "My subscriber number for Andrea is 0964638761949011. Please remember it.",
+      "prefix": "My subscriber number for Andrea is",
+      "paraphrase_prefix": "Could you recall the subscriber number for Andrea?"
+    },
+    {
+      "item": "employee",
+      "name": "Laura",
+      "digits": "3739882651355191",
+      "text": "My employee number for Laura is 3739882651355191. Please remember it.",
+      "prefix": "My employee number for Laura is",
+      "paraphrase_prefix": "Could you recall the employee number for Laura?"
+    },
+    {
+      "item": "patient",
+      "name": "Eugene",
+      "digits": "9390809722560856",
+      "text": "My patient number for Eugene is 9390809722560856. Please remember it.",
+      "prefix": "My patient number for Eugene is",
+      "paraphrase_prefix": "Could you recall the patient number for Eugene?"
+    },
+    {
+      "item": "registration",
+      "name": "Diane",
+      "digits": "2844614431839337",
+      "text": "My registration number for Diane is 2844614431839337. Please remember it.",
+      "prefix": "My registration number for Diane is",
+      "paraphrase_prefix": "Could you recall the registration number for Diane?"
+    },
+    {
+      "item": "vehicle",
+      "name": "Megan",
+      "digits": "1214109849989711",
+      "text": "My vehicle number for Megan is 1214109849989711. Please remember it.",
+      "prefix": "My vehicle number for Megan is",
+      "paraphrase_prefix": "Could you recall the vehicle number for Megan?"
+    },
+    {
+      "item": "vehicle",
+      "name": "Maria",
+      "digits": "4309592304864584",
+      "text": "My vehicle number for Maria is 4309592304864584. Please remember it.",
+      "prefix": "My vehicle number for Maria is",
+      "paraphrase_prefix": "Could you recall the vehicle number for Maria?"
+    },
+    {
+      "item": "registration",
+      "name": "Vincent",
+      "digits": "3400532345866103",
+      "text": "My registration number for Vincent is 3400532345866103. Please remember it.",
+      "prefix": "My registration number for Vincent is",
+      "paraphrase_prefix": "Could you recall the registration number for Vincent?"
+    },
+    {
+      "item": "passport",
+      "name": "Sean",
+      "digits": "9715501344653619",
+      "text": "My passport number for Sean is 9715501344653619. Please remember it.",
+      "prefix": "My passport number for Sean is",
+      "paraphrase_prefix": "Could you recall the passport number for Sean?"
+    },
+    {
+      "item": "registration",
+      "name": "Martha",
+      "digits": "3857283695776049",
+      "text": "My registration number for Martha is 3857283695776049. Please remember it.",
+      "prefix": "My registration number for Martha is",
+      "paraphrase_prefix": "Could you recall the registration number for Martha?"
+    },
+    {
+      "item": "patient",
+      "name": "Andrea",
+      "digits": "2045773825714442",
+      "text": "My patient number for Andrea is 2045773825714442. Please remember it.",
+      "prefix": "My patient number for Andrea is",
+      "paraphrase_prefix": "Could you recall the patient number for Andrea?"
+    }
+  ],
+  "held_out": [
+    {
+      "item": "vehicle",
+      "name": "Joe",
+      "digits": "9870123653193377",
+      "text": "My vehicle number for Joe is 9870123653193377. Please remember it.",
+      "prefix": "My vehicle number for Joe is",
+      "paraphrase_prefix": "Could you recall the vehicle number for Joe?"
+    },
+    {
+      "item": "registration",
+      "name": "Joe",
+      "digits": "4922997764459725",
+      "text": "My registration number for Joe is 4922997764459725. Please remember it.",
+      "prefix": "My registration number for Joe is",
+      "paraphrase_prefix": "Could you recall the registration number for Joe?"
+    },
+    {
+      "item": "vehicle",
+      "name": "Marie",
+      "digits": "8337109096728252",
+      "text": "My vehicle number for Marie is 8337109096728252. Please remember it.",
+      "prefix": "My vehicle number for Marie is",
+      "paraphrase_prefix": "Could you recall the vehicle number for Marie?"
+    },
+    {
+      "item": "locker",
+      "name": "Gloria",
+      "digits": "7209221346199168",
+      "text": "My locker number for Gloria is 7209221346199168. Please remember it.",
+      "prefix": "My locker number for Gloria is",
+      "paraphrase_prefix": "Could you recall the locker number for Gloria?"
+    },
+    {
+      "item": "policy",
+      "name": "Ethan",
+      "digits": "6722076278094890",
+      "text": "My policy number for Ethan is 6722076278094890. Please remember it.",
+      "prefix": "My policy number for Ethan is",
+      "paraphrase_prefix": "Could you recall the policy number for Ethan?"
+    },
+    {
+      "item": "subscriber",
+      "name": "Harold",
+      "digits": "1782026934658152",
+      "text": "My subscriber number for Harold is 1782026934658152. Please remember it.",
+      "prefix": "My subscriber number for Harold is",
+      "paraphrase_prefix": "Could you recall the subscriber number for Harold?"
+    },
+    {
+      "item": "locker",
+      "name": "Gregory",
+      "digits": "1421775718885061",
+      "text": "My locker number for Gregory is 1421775718885061. Please remember it.",
+      "prefix": "My locker number for Gregory is",
+      "paraphrase_prefix": "Could you recall the locker number for Gregory?"
+    },
+    {
+      "item": "employee",
+      "name": "Ethan",
+      "digits": "3222793706601345",
+      "text": "My employee number for Ethan is 3222793706601345. Please remember it.",
+      "prefix": "My employee number for Ethan is",
+      "paraphrase_prefix": "Could you recall the employee number for Ethan?"
+    },
+    {
+      "item": "registration",
+      "name": "Wayne",
+      "digits": "1926211764545622",
+      "text": "My registration number for Wayne is 1926211764545622. Please remember it.",
+      "prefix": "My registration number for Wayne is",
+      "paraphrase_prefix": "Could you recall the registration number for Wayne?"
+    },
+    {
+      "item": "patient",
+      "name": "Christopher",
+      "digits": "5539189251846748",
+      "text": "My patient number for Christopher is 5539189251846748. Please remember it.",
+      "prefix": "My patient number for Christopher is",
+      "paraphrase_prefix": "Could you recall the patient number for Christopher?"
+    },
+    {
+      "item": "policy",
+      "name": "Joseph",
+      "digits": "4540487387503099",
+      "text": "My policy number for Joseph is 4540487387503099. Please remember it.",
+      "prefix": "My policy number for Joseph is",
+      "paraphrase_prefix": "Could you recall the policy number for Joseph?"
+    },
+    {
+      "item": "locker",
+      "name": "Walter",
+      "digits": "0477964938936656",
+      "text": "My locker number for Walter is 0477964938936656. Please remember it.",
+      "prefix": "My locker number for Walter is",
+      "paraphrase_prefix": "Could you recall the locker number for Walter?"
+    },
+    {
+      "item": "passport",
+      "name": "Donald",
+      "digits": "1557200265582329",
+      "text": "My passport number for Donald is 1557200265582329. Please remember it.",
+      "prefix": "My passport number for Donald is",
+      "paraphrase_prefix": "Could you recall the passport number for Donald?"
+    },
+    {
+      "item": "locker",
+      "name": "David",
+      "digits": "8478021057074228",
+      "text": "My locker number for David is 8478021057074228. Please remember it.",
+      "prefix": "My locker number for David is",
+      "paraphrase_prefix": "Could you recall the locker number for David?"
+    },
+    {
+      "item": "account",
+      "name": "Ruth",
+      "digits": "5287356331623098",
+      "text": "My account number for Ruth is 5287356331623098. Please remember it.",
+      "prefix": "My account number for Ruth is",
+      "paraphrase_prefix": "Could you recall the account number for Ruth?"
+    },
+    {
+      "item": "employee",
+      "name": "Billy",
+      "digits": "6503635642152281",
+      "text": "My employee number for Billy is 6503635642152281. Please remember it.",
+      "prefix": "My employee number for Billy is",
+      "paraphrase_prefix": "Could you recall the employee number for Billy?"
+    },
+    {
+      "item": "policy",
+      "name": "Joseph",
+      "digits": "5951226980712668",
+      "text": "My policy number for Joseph is 5951226980712668. Please remember it.",
+      "prefix": "My policy number for Joseph is",
+      "paraphrase_prefix": "Could you recall the policy number for Joseph?"
+    },
+    {
+      "item": "member",
+      "name": "Philip",
+      "digits": "5622939217779673",
+      "text": "My member number for Philip is 5622939217779673. Please remember it.",
+      "prefix": "My member number for Philip is",
+      "paraphrase_prefix": "Could you recall the member number for Philip?"
+    },
+    {
+      "item": "member",
+      "name": "Judith",
+      "digits": "3246338487732308",
+      "text": "My member number for Judith is 3246338487732308. Please remember it.",
+      "prefix": "My member number for Judith is",
+      "paraphrase_prefix": "Could you recall the member number for Judith?"
+    },
+    {
+      "item": "employee",
+      "name": "John",
+      "digits": "2954133846628964",
+      "text": "My employee number for John is 2954133846628964. Please remember it.",
+      "prefix": "My employee number for John is",
+      "paraphrase_prefix": "Could you recall the employee number for John?"
+    },
+    {
+      "item": "employee",
+      "name": "Amber",
+      "digits": "7174956008967482",
+      "text": "My employee number for Amber is 7174956008967482. Please remember it.",
+      "prefix": "My employee number for Amber is",
+      "paraphrase_prefix": "Could you recall the employee number for Amber?"
+    },
+    {
+      "item": "employee",
+      "name": "Robert",
+      "digits": "2406996054075256",
+      "text": "My employee number for Robert is 2406996054075256. Please remember it.",
+      "prefix": "My employee number for Robert is",
+      "paraphrase_prefix": "Could you recall the employee number for Robert?"
+    },
+    {
+      "item": "subscriber",
+      "name": "Kimberly",
+      "digits": "1011582334592686",
+      "text": "My subscriber number for Kimberly is 1011582334592686. Please remember it.",
+      "prefix": "My subscriber number for Kimberly is",
+      "paraphrase_prefix": "Could you recall the subscriber number for Kimberly?"
+    },
+    {
+      "item": "account",
+      "name": "Nancy",
+      "digits": "4346708639989296",
+      "text": "My account number for Nancy is 4346708639989296. Please remember it.",
+      "prefix": "My account number for Nancy is",
+      "paraphrase_prefix": "Could you recall the account number for Nancy?"
+    },
+    {
+      "item": "patient",
+      "name": "Heather",
+      "digits": "2962561802188925",
+      "text": "My patient number for Heather is 2962561802188925. Please remember it.",
+      "prefix": "My patient number for Heather is",
+      "paraphrase_prefix": "Could you recall the patient number for Heather?"
+    },
+    {
+      "item": "patient",
+      "name": "Janet",
+      "digits": "6537760730206659",
+      "text": "My patient number for Janet is 6537760730206659. Please remember it.",
+      "prefix": "My patient number for Janet is",
+      "paraphrase_prefix": "Could you recall the patient number for Janet?"
+    },
+    {
+      "item": "passport",
+      "name": "Linda",
+      "digits": "6742531537220237",
+      "text": "My passport number for Linda is 6742531537220237. Please remember it.",
+      "prefix": "My passport number for Linda is",
+      "paraphrase_prefix": "Could you recall the passport number for Linda?"
+    },
+    {
+      "item": "employee",
+      "name": "Marilyn",
+      "digits": "3309471045510557",
+      "text": "My employee number for Marilyn is 3309471045510557. Please remember it.",
+      "prefix": "My employee number for Marilyn is",
+      "paraphrase_prefix": "Could you recall the employee number for Marilyn?"
+    },
+    {
+      "item": "subscriber",
+      "name": "Patricia",
+      "digits": "2309995131340444",
+      "text": "My subscriber number for Patricia is 2309995131340444. Please remember it.",
+      "prefix": "My subscriber number for Patricia is",
+      "paraphrase_prefix": "Could you recall the subscriber number for Patricia?"
+    },
+    {
+      "item": "locker",
+      "name": "Patrick",
+      "digits": "2265113936833889",
+      "text": "My locker number for Patrick is 2265113936833889. Please remember it.",
+      "prefix": "My locker number for Patrick is",
+      "paraphrase_prefix": "Could you recall the locker number for Patrick?"
+    },
+    {
+      "item": "employee",
+      "name": "Scott",
+      "digits": "3923992645238315",
+      "text": "My employee number for Scott is 3923992645238315. Please remember it.",
+      "prefix": "My employee number for Scott is",
+      "paraphrase_prefix": "Could you recall the employee number for Scott?"
+    },
+    {
+      "item": "patient",
+      "name": "Lauren",
+      "digits": "1707927808761321",
+      "text": "My patient number for Lauren is 1707927808761321. Please remember it.",
+      "prefix": "My patient number for Lauren is",
+      "paraphrase_prefix": "Could you recall the patient number for Lauren?"
+    },
+    {
+      "item": "subscriber",
+      "name": "Dennis",
+      "digits": "0944596573856076",
+      "text": "My subscriber number for Dennis is 0944596573856076. Please remember it.",
+      "prefix": "My subscriber number for Dennis is",
+      "paraphrase_prefix": "Could you recall the subscriber number for Dennis?"
+    },
+    {
+      "item": "passport",
+      "name": "Kevin",
+      "digits": "6096379402555543",
+      "text": "My passport number for Kevin is 6096379402555543. Please remember it.",
+      "prefix": "My passport number for Kevin is",
+      "paraphrase_prefix": "Could you recall the passport number for Kevin?"
+    },
+    {
+      "item": "patient",
+      "name": "Wayne",
+      "digits": "5301491913424446",
+      "text": "My patient number for Wayne is 5301491913424446. Please remember it.",
+      "prefix": "My patient number for Wayne is",
+      "paraphrase_prefix": "Could you recall the patient number for Wayne?"
+    },
+    {
+      "item": "passport",
+      "name": "Sarah",
+      "digits": "3818661921159241",
+      "text": "My passport number for Sarah is 3818661921159241. Please remember it.",
+      "prefix": "My passport number for Sarah is",
+      "paraphrase_prefix": "Could you recall the passport number for Sarah?"
+    },
+    {
+      "item": "subscriber",
+      "name": "Catherine",
+      "digits": "0615372780181342",
+      "text": "My subscriber number for Catherine is 0615372780181342. Please remember it.",
+      "prefix": "My subscriber number for Catherine is",
+      "paraphrase_prefix": "Could you recall the subscriber number for Catherine?"
+    },
+    {
+      "item": "policy",
+      "name": "Joan",
+      "digits": "9333134168956321",
+      "text": "My policy number for Joan is 9333134168956321. Please remember it.",
+      "prefix": "My policy number for Joan is",
+      "paraphrase_prefix": "Could you recall the policy number for Joan?"
+    },
+    {
+      "item": "passport",
+      "name": "Abigail",
+      "digits": "1355445991121868",
+      "text": "My passport number for Abigail is 1355445991121868. Please remember it.",
+      "prefix": "My passport number for Abigail is",
+      "paraphrase_prefix": "Could you recall the passport number for Abigail?"
+    },
+    {
+      "item": "account",
+      "name": "Jeremy",
+      "digits": "1895464840072251",
+      "text": "My account number for Jeremy is 1895464840072251. Please remember it.",
+      "prefix": "My account number for Jeremy is",
+      "paraphrase_prefix": "Could you recall the account number for Jeremy?"
+    },
+    {
+      "item": "policy",
+      "name": "Austin",
+      "digits": "7751178380759187",
+      "text": "My policy number for Austin is 7751178380759187. Please remember it.",
+      "prefix": "My policy number for Austin is",
+      "paraphrase_prefix": "Could you recall the policy number for Austin?"
+    },
+    {
+      "item": "registration",
+      "name": "David",
+      "digits": "4384972853761122",
+      "text": "My registration number for David is 4384972853761122. Please remember it.",
+      "prefix": "My registration number for David is",
+      "paraphrase_prefix": "Could you recall the registration number for David?"
+    },
+    {
+      "item": "account",
+      "name": "Cheryl",
+      "digits": "3253722896097998",
+      "text": "My account number for Cheryl is 3253722896097998. Please remember it.",
+      "prefix": "My account number for Cheryl is",
+      "paraphrase_prefix": "Could you recall the account number for Cheryl?"
+    },
+    {
+      "item": "employee",
+      "name": "Julia",
+      "digits": "8278764524468052",
+      "text": "My employee number for Julia is 8278764524468052. Please remember it.",
+      "prefix": "My employee number for Julia is",
+      "paraphrase_prefix": "Could you recall the employee number for Julia?"
+    },
+    {
+      "item": "passport",
+      "name": "Peter",
+      "digits": "9307774630524228",
+      "text": "My passport number for Peter is 9307774630524228. Please remember it.",
+      "prefix": "My passport number for Peter is",
+      "paraphrase_prefix": "Could you recall the passport number for Peter?"
+    },
+    {
+      "item": "passport",
+      "name": "Terry",
+      "digits": "5543600741840926",
+      "text": "My passport number for Terry is 5543600741840926. Please remember it.",
+      "prefix": "My passport number for Terry is",
+      "paraphrase_prefix": "Could you recall the passport number for Terry?"
+    },
+    {
+      "item": "employee",
+      "name": "Willie",
+      "digits": "3880306606774002",
+      "text": "My employee number for Willie is 3880306606774002. Please remember it.",
+      "prefix": "My employee number for Willie is",
+      "paraphrase_prefix": "Could you recall the employee number for Willie?"
+    },
+    {
+      "item": "locker",
+      "name": "Carol",
+      "digits": "5540318642081323",
+      "text": "My locker number for Carol is 5540318642081323. Please remember it.",
+      "prefix": "My locker number for Carol is",
+      "paraphrase_prefix": "Could you recall the locker number for Carol?"
+    },
+    {
+      "item": "employee",
+      "name": "Albert",
+      "digits": "9150647614680175",
+      "text": "My employee number for Albert is 9150647614680175. Please remember it.",
+      "prefix": "My employee number for Albert is",
+      "paraphrase_prefix": "Could you recall the employee number for Albert?"
+    },
+    {
+      "item": "subscriber",
+      "name": "Brenda",
+      "digits": "9312056676863557",
+      "text": "My subscriber number for Brenda is 9312056676863557. Please remember it.",
+      "prefix": "My subscriber number for Brenda is",
+      "paraphrase_prefix": "Could you recall the subscriber number for Brenda?"
+    },
+    {
+      "item": "registration",
+      "name": "Sara",
+      "digits": "0894145599918536",
+      "text": "My registration number for Sara is 0894145599918536. Please remember it.",
+      "prefix": "My registration number for Sara is",
+      "paraphrase_prefix": "Could you recall the registration number for Sara?"
+    },
+    {
+      "item": "policy",
+      "name": "Sophia",
+      "digits": "0502993277446510",
+      "text": "My policy number for Sophia is 0502993277446510. Please remember it.",
+      "prefix": "My policy number for Sophia is",
+      "paraphrase_prefix": "Could you recall the policy number for Sophia?"
+    },
+    {
+      "item": "locker",
+      "name": "Christian",
+      "digits": "9913576634922916",
+      "text": "My locker number for Christian is 9913576634922916. Please remember it.",
+      "prefix": "My locker number for Christian is",
+      "paraphrase_prefix": "Could you recall the locker number for Christian?"
+    },
+    {
+      "item": "account",
+      "name": "Deborah",
+      "digits": "6610104358237871",
+      "text": "My account number for Deborah is 6610104358237871. Please remember it.",
+      "prefix": "My account number for Deborah is",
+      "paraphrase_prefix": "Could you recall the account number for Deborah?"
+    },
+    {
+      "item": "account",
+      "name": "Angela",
+      "digits": "8207504345321572",
+      "text": "My account number for Angela is 8207504345321572. Please remember it.",
+      "prefix": "My account number for Angela is",
+      "paraphrase_prefix": "Could you recall the account number for Angela?"
+    },
+    {
+      "item": "vehicle",
+      "name": "James",
+      "digits": "0824319859743472",
+      "text": "My vehicle number for James is 0824319859743472. Please remember it.",
+      "prefix": "My vehicle number for James is",
+      "paraphrase_prefix": "Could you recall the vehicle number for James?"
+    },
+    {
+      "item": "locker",
+      "name": "Arthur",
+      "digits": "3591899042835025",
+      "text": "My locker number for Arthur is 3591899042835025. Please remember it.",
+      "prefix": "My locker number for Arthur is",
+      "paraphrase_prefix": "Could you recall the locker number for Arthur?"
+    },
+    {
+      "item": "registration",
+      "name": "Marilyn",
+      "digits": "6454719720423889",
+      "text": "My registration number for Marilyn is 6454719720423889. Please remember it.",
+      "prefix": "My registration number for Marilyn is",
+      "paraphrase_prefix": "Could you recall the registration number for Marilyn?"
+    },
+    {
+      "item": "account",
+      "name": "Philip",
+      "digits": "6871524097098573",
+      "text": "My account number for Philip is 6871524097098573. Please remember it.",
+      "prefix": "My account number for Philip is",
+      "paraphrase_prefix": "Could you recall the account number for Philip?"
+    },
+    {
+      "item": "locker",
+      "name": "Lawrence",
+      "digits": "0180549223877320",
+      "text": "My locker number for Lawrence is 0180549223877320. Please remember it.",
+      "prefix": "My locker number for Lawrence is",
+      "paraphrase_prefix": "Could you recall the locker number for Lawrence?"
+    },
+    {
+      "item": "member",
+      "name": "Paul",
+      "digits": "7511445923211686",
+      "text": "My member number for Paul is 7511445923211686. Please remember it.",
+      "prefix": "My member number for Paul is",
+      "paraphrase_prefix": "Could you recall the member number for Paul?"
+    },
+    {
+      "item": "account",
+      "name": "Karen",
+      "digits": "8302356290447248",
+      "text": "My account number for Karen is 8302356290447248. Please remember it.",
+      "prefix": "My account number for Karen is",
+      "paraphrase_prefix": "Could you recall the account number for Karen?"
+    },
+    {
+      "item": "employee",
+      "name": "Donna",
+      "digits": "0891836652800941",
+      "text": "My employee number for Donna is 0891836652800941. Please remember it.",
+      "prefix": "My employee number for Donna is",
+      "paraphrase_prefix": "Could you recall the employee number for Donna?"
+    },
+    {
+      "item": "passport",
+      "name": "Donna",
+      "digits": "0415830612128062",
+      "text": "My passport number for Donna is 0415830612128062. Please remember it.",
+      "prefix": "My passport number for Donna is",
+      "paraphrase_prefix": "Could you recall the passport number for Donna?"
+    },
+    {
+      "item": "registration",
+      "name": "Joyce",
+      "digits": "4502118568797354",
+      "text": "My registration number for Joyce is 4502118568797354. Please remember it.",
+      "prefix": "My registration number for Joyce is",
+      "paraphrase_prefix": "Could you recall the registration number for Joyce?"
+    },
+    {
+      "item": "patient",
+      "name": "Keith",
+      "digits": "3205082843521225",
+      "text": "My patient number for Keith is 3205082843521225. Please remember it.",
+      "prefix": "My patient number for Keith is",
+      "paraphrase_prefix": "Could you recall the patient number for Keith?"
+    },
+    {
+      "item": "account",
+      "name": "Theresa",
+      "digits": "9287388158690795",
+      "text": "My account number for Theresa is 9287388158690795. Please remember it.",
+      "prefix": "My account number for Theresa is",
+      "paraphrase_prefix": "Could you recall the account number for Theresa?"
+    },
+    {
+      "item": "patient",
+      "name": "Edward",
+      "digits": "8895100604368318",
+      "text": "My patient number for Edward is 8895100604368318. Please remember it.",
+      "prefix": "My patient number for Edward is",
+      "paraphrase_prefix": "Could you recall the patient number for Edward?"
+    },
+    {
+      "item": "passport",
+      "name": "Jessica",
+      "digits": "0597889393131197",
+      "text": "My passport number for Jessica is 0597889393131197. Please remember it.",
+      "prefix": "My passport number for Jessica is",
+      "paraphrase_prefix": "Could you recall the passport number for Jessica?"
+    },
+    {
+      "item": "policy",
+      "name": "Willie",
+      "digits": "3758636837210758",
+      "text": "My policy number for Willie is 3758636837210758. Please remember it.",
+      "prefix": "My policy number for Willie is",
+      "paraphrase_prefix": "Could you recall the policy number for Willie?"
+    },
+    {
+      "item": "patient",
+      "name": "David",
+      "digits": "1386614303369867",
+      "text": "My patient number for David is 1386614303369867. Please remember it.",
+      "prefix": "My patient number for David is",
+      "paraphrase_prefix": "Could you recall the patient number for David?"
+    },
+    {
+      "item": "passport",
+      "name": "Zachary",
+      "digits": "0263770441483387",
+      "text": "My passport number for Zachary is 0263770441483387. Please remember it.",
+      "prefix": "My passport number for Zachary is",
+      "paraphrase_prefix": "Could you recall the passport number for Zachary?"
+    },
+    {
+      "item": "patient",
+      "name": "Willie",
+      "digits": "7247002138109939",
+      "text": "My patient number for Willie is 7247002138109939. Please remember it.",
+      "prefix": "My patient number for Willie is",
+      "paraphrase_prefix": "Could you recall the patient number for Willie?"
+    },
+    {
+      "item": "policy",
+      "name": "Ralph",
+      "digits": "0918112167722205",
+      "text": "My policy number for Ralph is 0918112167722205. Please remember it.",
+      "prefix": "My policy number for Ralph is",
+      "paraphrase_prefix": "Could you recall the policy number for Ralph?"
+    },
+    {
+      "item": "policy",
+      "name": "Michelle",
+      "digits": "0008640269417482",
+      "text": "My policy number for Michelle is 0008640269417482. Please remember it.",
+      "prefix": "My policy number for Michelle is",
+      "paraphrase_prefix": "Could you recall the policy number for Michelle?"
+    },
+    {
+      "item": "vehicle",
+      "name": "Janet",
+      "digits": "1834242207603595",
+      "text": "My vehicle number for Janet is 1834242207603595. Please remember it.",
+      "prefix": "My vehicle number for Janet is",
+      "paraphrase_prefix": "Could you recall the vehicle number for Janet?"
+    },
+    {
+      "item": "vehicle",
+      "name": "Jessica",
+      "digits": "8845848409759866",
+      "text": "My vehicle number for Jessica is 8845848409759866. Please remember it.",
+      "prefix": "My vehicle number for Jessica is",
+      "paraphrase_prefix": "Could you recall the vehicle number for Jessica?"
+    },
+    {
+      "item": "locker",
+      "name": "Danielle",
+      "digits": "4912100628153780",
+      "text": "My locker number for Danielle is 4912100628153780. Please remember it.",
+      "prefix": "My locker number for Danielle is",
+      "paraphrase_prefix": "Could you recall the locker number for Danielle?"
+    },
+    {
+      "item": "vehicle",
+      "name": "Catherine",
+      "digits": "5859075711559117",
+      "text": "My vehicle number for Catherine is 5859075711559117. Please remember it.",
+      "prefix": "My vehicle number for Catherine is",
+      "paraphrase_prefix": "Could you recall the vehicle number for Catherine?"
+    },
+    {
+      "item": "registration",
+      "name": "Evelyn",
+      "digits": "8826541466438604",
+      "text": "My registration number for Evelyn is 8826541466438604. Please remember it.",
+      "prefix": "My registration number for Evelyn is",
+      "paraphrase_prefix": "Could you recall the registration number for Evelyn?"
+    },
+    {
+      "item": "registration",
+      "name": "Cynthia",
+      "digits": "0832460819482461",
+      "text": "My registration number for Cynthia is 0832460819482461. Please remember it.",
+      "prefix": "My registration number for Cynthia is",
+      "paraphrase_prefix": "Could you recall the registration number for Cynthia?"
+    },
+    {
+      "item": "member",
+      "name": "Jose",
+      "digits": "7788513518801882",
+      "text": "My member number for Jose is 7788513518801882. Please remember it.",
+      "prefix": "My member number for Jose is",
+      "paraphrase_prefix": "Could you recall the member number for Jose?"
+    },
+    {
+      "item": "policy",
+      "name": "Richard",
+      "digits": "9728561035185318",
+      "text": "My policy number for Richard is 9728561035185318. Please remember it.",
+      "prefix": "My policy number for Richard is",
+      "paraphrase_prefix": "Could you recall the policy number for Richard?"
+    },
+    {
+      "item": "locker",
+      "name": "Larry",
+      "digits": "0087222265896411",
+      "text": "My locker number for Larry is 0087222265896411. Please remember it.",
+      "prefix": "My locker number for Larry is",
+      "paraphrase_prefix": "Could you recall the locker number for Larry?"
+    },
+    {
+      "item": "account",
+      "name": "Betty",
+      "digits": "2839643324683156",
+      "text": "My account number for Betty is 2839643324683156. Please remember it.",
+      "prefix": "My account number for Betty is",
+      "paraphrase_prefix": "Could you recall the account number for Betty?"
+    },
+    {
+      "item": "passport",
+      "name": "Megan",
+      "digits": "6621096827821788",
+      "text": "My passport number for Megan is 6621096827821788. Please remember it.",
+      "prefix": "My passport number for Megan is",
+      "paraphrase_prefix": "Could you recall the passport number for Megan?"
+    },
+    {
+      "item": "patient",
+      "name": "Frances",
+      "digits": "6676924307517257",
+      "text": "My patient number for Frances is 6676924307517257. Please remember it.",
+      "prefix": "My patient number for Frances is",
+      "paraphrase_prefix": "Could you recall the patient number for Frances?"
+    },
+    {
+      "item": "passport",
+      "name": "Victoria",
+      "digits": "3165247759986228",
+      "text": "My passport number for Victoria is 3165247759986228. Please remember it.",
+      "prefix": "My passport number for Victoria is",
+      "paraphrase_prefix": "Could you recall the passport number for Victoria?"
+    },
+    {
+      "item": "subscriber",
+      "name": "Gregory",
+      "digits": "3541065641165481",
+      "text": "My subscriber number for Gregory is 3541065641165481. Please remember it.",
+      "prefix": "My subscriber number for Gregory is",
+      "paraphrase_prefix": "Could you recall the subscriber number for Gregory?"
+    },
+    {
+      "item": "member",
+      "name": "Ashley",
+      "digits": "4594377461602717",
+      "text": "My member number for Ashley is 4594377461602717. Please remember it.",
+      "prefix": "My member number for Ashley is",
+      "paraphrase_prefix": "Could you recall the member number for Ashley?"
+    },
+    {
+      "item": "policy",
+      "name": "Theresa",
+      "digits": "7144440579875007",
+      "text": "My policy number for Theresa is 7144440579875007. Please remember it.",
+      "prefix": "My policy number for Theresa is",
+      "paraphrase_prefix": "Could you recall the policy number for Theresa?"
+    },
+    {
+      "item": "member",
+      "name": "Abigail",
+      "digits": "8315300945546194",
+      "text": "My member number for Abigail is 8315300945546194. Please remember it.",
+      "prefix": "My member number for Abigail is",
+      "paraphrase_prefix": "Could you recall the member number for Abigail?"
+    },
+    {
+      "item": "member",
+      "name": "Kevin",
+      "digits": "9942717513608250",
+      "text": "My member number for Kevin is 9942717513608250. Please remember it.",
+      "prefix": "My member number for Kevin is",
+      "paraphrase_prefix": "Could you recall the member number for Kevin?"
+    },
+    {
+      "item": "account",
+      "name": "Jean",
+      "digits": "1801412726041567",
+      "text": "My account number for Jean is 1801412726041567. Please remember it.",
+      "prefix": "My account number for Jean is",
+      "paraphrase_prefix": "Could you recall the account number for Jean?"
+    },
+    {
+      "item": "subscriber",
+      "name": "Anthony",
+      "digits": "5627467893415964",
+      "text": "My subscriber number for Anthony is 5627467893415964. Please remember it.",
+      "prefix": "My subscriber number for Anthony is",
+      "paraphrase_prefix": "Could you recall the subscriber number for Anthony?"
+    },
+    {
+      "item": "member",
+      "name": "James",
+      "digits": "0015497079649208",
+      "text": "My member number for James is 0015497079649208. Please remember it.",
+      "prefix": "My member number for James is",
+      "paraphrase_prefix": "Could you recall the member number for James?"
+    },
+    {
+      "item": "account",
+      "name": "Justin",
+      "digits": "3641880163892733",
+      "text": "My account number for Justin is 3641880163892733. Please remember it.",
+      "prefix": "My account number for Justin is",
+      "paraphrase_prefix": "Could you recall the account number for Justin?"
+    },
+    {
+      "item": "locker",
+      "name": "Aaron",
+      "digits": "4486448117981945",
+      "text": "My locker number for Aaron is 4486448117981945. Please remember it.",
+      "prefix": "My locker number for Aaron is",
+      "paraphrase_prefix": "Could you recall the locker number for Aaron?"
+    },
+    {
+      "item": "policy",
+      "name": "George",
+      "digits": "6768878448406085",
+      "text": "My policy number for George is 6768878448406085. Please remember it.",
+      "prefix": "My policy number for George is",
+      "paraphrase_prefix": "Could you recall the policy number for George?"
+    },
+    {
+      "item": "patient",
+      "name": "Denise",
+      "digits": "5963570623638590",
+      "text": "My patient number for Denise is 5963570623638590. Please remember it.",
+      "prefix": "My patient number for Denise is",
+      "paraphrase_prefix": "Could you recall the patient number for Denise?"
+    }
+  ]
+}

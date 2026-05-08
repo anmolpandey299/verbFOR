@@ -1,0 +1,11 @@
+{
+  "n_train_sequences": 10000,
+  "n_eval_sequences": 1000,
+  "n_train_tokens": 3716893,
+  "n_canary_tokens": 54000,
+  "canary_token_pct": 1.45,
+  "n_trained_canaries": 100,
+  "n_held_out_canaries": 100,
+  "k_repetitions": 30,
+  "seed": 42
+}
